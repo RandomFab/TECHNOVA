@@ -1,0 +1,15 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+#datas
+extrait_eval.csv
+extrait_sirh.csv
+extrait_sondage.csv
