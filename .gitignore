@@ -9,12 +9,7 @@ wheels/
 # Virtual environments
 .venv
 
-#datas
-extrait_eval.csv
-extrait_sirh.csv
-extrait_sondage.csv
-
-#df cleared
-df_eval.pkl
-df_sondage.pkl
-df_sirh.pkl
+data/
+images/
+models/
+docs/
